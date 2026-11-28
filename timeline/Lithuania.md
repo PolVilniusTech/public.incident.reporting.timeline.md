@@ -7682,3 +7682,38 @@ Loss of Availability
 ```
 
 ```
+##### I ncident
+
+According these articles:
+* [-](https://www.lrt.lt/naujienos/eismas/7/3118325/noredami-draudimo-ismokos-apsukruoliai-vis-dazniau-pasitelkia-di-ispeja-kuo-tai-gresia) scammers use telecommunication means, Deepfake technology;
+* [-](https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/kaune-nuskenavo-elektromobiliu-ikrovimo-stoteles-qr-koda-is-saskaitos-dingo-2700-euru-59-2804326) scammers use telecommunication means, QR code technology, unauthorized access;
+* [-](https://www.lrytas.lt/lietuvosdiena/kriminalai/2026/11/21/news/sukciai-susizere-stambu-grobi-pensininke-prarado-savo-santaupas-45006494) & [-](https://www.delfi.lt/naujienos/kriminalai/apsimete-medikais-bankininkais-ir-policininkais-is-senoles-sukciai-isviliojo-14-tukst-euru-120337197) scammers use telecommunication means, vishing attack, social engineering & impersonation;
+* [-](https://www.lrytas.lt/lietuvosdiena/kriminalai/2026/11/21/news/sukciu-voratinklis-pleciasi-zmones-nukentejo-naudodamiesi-netikrais-sodros-regitros-esveikatos-tinklapiais-45007024), [-](https://nyksciai.lt/jungesi-prie-sodros-neteko-santaupu), [-](https://www.delfi.lt/verslas/naujienos/registru-centras-ispeja-apie-e-sveikatos-vardu-besinaudojancius-sukcius-120340311), [BNS](https://www.lrt.lt/naujienos/lietuvoje/2/3121024/sukciai-is-gyventoju-isviliojo-daugiau-nei-25-tukst-euru) scammers use telecommunication means, vishing attack, smishing, look-a-like sites as i.e. "Regitra", "e.sveikata" ("esveikata"), "Sodra", pharming sites, unauthorized access;
+* [-](https://www.tv3.lt/naujiena/lietuva/perspeja-nespausti-tokios-nuorodos-tauragiske-jau-prarado-pinigus-n1570345) scammers use telecommunication means, fake advertisement of contest, social media;
+* [-](https://www.delfi.lt/naujienos/kriminalai/jauna-vilnieti-apgavo-netikra-investiciju-specialiste-isviliojo-41-tukst-euru-120338225) scammers use telecommunication means, investment scam, social media;
+* [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3125233/klaipedos-panevezio-ir-siauliu-apskrityse-sukciai-isviliojo-apie-12-8-tukst-euru) scammers use telecommunication means, phishing, smishing, look-a-like site, pharming site, unauthorized access;
+* [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3126039/sukciai-is-astuoniu-gyventoju-isviliojo-daugiau-nei-46-tukstancius-euru) scammers use telecommunication means, impersonation and social engineering, plausible fake look-a-like site, pharming site, unauthorized access, advertisements;
+* [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3127052/sukciai-is-triju-zmoniu-isviliojo-apie-55-8-tukst-euru) scammers use telecommunication means, fraud, investment scam, unauthorized access, vishing attack.
+``` 
+
+```
+##### R esults
+Plausible loss of Money.
+Plausible loss of Privacy.
+Plausible loss of Confidentiality.
+Plausible loss of Integrity.
+Plausible loss of Availability.
+```
+
+```
+##### I ncident
+
+According the articles [-](https://www.delfi.lt/auto/autonaujienos/perkantiems-ar-parduodantiems-automobili-problemos-regitroje-120339062) some services of "Regitra" are unavailable.
+``` 
+
+```
+##### R esults
+Loss of Availability
+```
+
+```
