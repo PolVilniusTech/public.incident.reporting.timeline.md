@@ -1016,3 +1016,15 @@ Loss of integrity.
 ```
 
 ```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/mokslas/technologijos/europos-komisija-tapo-kibernetines-atakos-taikiniu-120336281) European Commission was hacked, as result, sensitive data was lost.
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
