@@ -462,3 +462,16 @@ Loss of Availability.
 ```
 
 ```
+##### I ncident
+
+According Articles [-](https://www.tv3.lt/naujiena/uzsienis/kaliningrado-sritis-atakuojama-dronais-laikinai-uzdarytas-oro-uostas-n1570433), [-](https://madeinvilnius.lt/naujienos/lietuvos-naujienos/lietuvoje-plinta-pranesimai-apie-itartinas-sms-uz-darba-zadama-350-euru/), [-](https://www.15min.lt/naujiena/aktualu/pasaulis/ukraina-talzanciuose-rusijos-dronuose-lietuviskos-sim-korteles-ir-vakaru-technologijos-57-2811146) exists chance of restrictions of Mobile's Internet Data. IoT Russian Drones are using Lithuanian SIM cards, while there could be lacking view of terms of service. Smishing attacks, that offers fake employment or self-destructive activity as being a technology mule against service terms. p.s. Telecommunication calls with employment offers was popular in early Year of 2021.
+```
+
+```
+##### R esults
+Loss of Confidentiality.
+Loss of Integrity.
+Loss of Availability.
+```
+
+```
