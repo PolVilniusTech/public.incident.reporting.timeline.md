@@ -955,3 +955,64 @@ Loss of privacy.
 ```
 
 ```
+##### I ncident
+
+According following article [BNS](https://www.lrt.lt/naujienos/pasaulyje/6/3122123/po-pranesimu-apie-tariama-ataka-pries-kaliningrado-sriti-lenkijoje-dezinformacijos-banga) exists increased level of disinformation in Poland, while experts just found out, that disinformation are cheap in cash [-](https://www.delfi.lt/saugu/naujienos/dezinformacija-zengia-i-nauja-etapa-tapo-500-kartu-pigesne-120339384).
+```
+
+```
+##### R esults
+Loss of integrity.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/mokslas/technologijos/svediskas-electrolux-boileris-jungesi-prie-serverio-maskvoje-iranga-parduodama-ir-lietuvoje-120339647) Russian Software are used in IoT device, that are sold in the E.U. Either way, while exists restrictions on goods (www.sanctionsmap.eu), this should not be allowed.
+```
+
+```
+##### R esults
+Loss of integrity.
+```
+
+```
+##### I ncident
+
+According following article [BNS](https://www.15min.lt/naujiena/aktualu/pasaulis/naujas-duomenu-nutekejimas-danijoje-nukentejo-11-tukst-zmoniu-57-2815090) Denmark was a victim of data leak of 11 thousand persons from their National registry of Denmark.
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://tv.lrytas.lt/zinios/lietuvos-diena/2026/11/26/news/telefonu-prabilo-virsininko-balsu-ir-isviliojo-220-tukst-euru-tokios-apgavystes-jau-pasieke-ir-lietuva-45072018) scammers are embracing the Deepfake technology in the E.U.
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+Loss of integrity.
+Loss of authenticity.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.15min.lt/verslas/naujiena/mokslas-it/programisiai-isilauze-i-didziausia-pasaulyje-slaptazodziu-saugykla-1290-2814814) Password Manager Software platform "1Password" was hacked by breaching "Github's" contributor's account through enforced 2-FA. Either way, the original media outlet is not in restricted list of media outlets (www.sanctionsmap.eu).
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+Loss of integrity.
+```
+
+```
