@@ -968,7 +968,7 @@ Loss of integrity.
 ```
 ##### I ncident
 
-According following article [-](https://www.delfi.lt/mokslas/technologijos/svediskas-electrolux-boileris-jungesi-prie-serverio-maskvoje-iranga-parduodama-ir-lietuvoje-120339647) Russian Software are used in IoT device, that are sold in the E.U. Either way, while exists restrictions on goods (www.sanctionsmap.eu), this should not be allowed.
+According following article [-](https://www.delfi.lt/mokslas/technologijos/svediskas-electrolux-boileris-jungesi-prie-serverio-maskvoje-iranga-parduodama-ir-lietuvoje-120339647) Russian Software are used in IoT device(s), that are sold in the E.U. Either way, while exists restrictions on goods (www.sanctionsmap.eu), this should not be allowed.
 ```
 
 ```
