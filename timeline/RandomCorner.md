@@ -739,7 +739,8 @@ Following list of Meteorites, that landed on Earth, for those who would be inter
 * [LRT.lt](https://www.lrt.lt/naujienos/mokslas-ir-it/11/2641206/birzeli-i-amerikiecio-nama-pataike-meteoritas-tyrimai-atskleide-idomu-fakta-apie-jo-amziu);
 * [LRT.lt](https://www.lrt.lt/naujienos/mokslas-ir-it/11/2862104/vokietijos-policija-teigia-kad-meteoritas-netoli-koblenco-miesto-apgadino-namu-stogus);
 * [NP.pl](https://naukawpolsce.pl/aktualnosci/news%2C112704%2Cpod-lodzia-odnaleziono-nowy-meteoryt-zelazny-w-sobote-rusza-jego-badania);
-* [Lrytas.lt](https://www.lrytas.lt/it/ismanyk/2026/07/29/news/namo-stoga-pramuses-meteoritas-pateike-staigmena-mokslininkai-sako-tai-uzuomina-i-gyvybes-pradzia-43292104).
+* [Lrytas.lt](https://www.lrytas.lt/it/ismanyk/2026/07/29/news/namo-stoga-pramuses-meteoritas-pateike-staigmena-mokslininkai-sako-tai-uzuomina-i-gyvybes-pradzia-43292104);
+* [Lrytas.lt](https://www.lrytas.lt/it/neitiketini-faktai/2026/12/01/news/tikejosi-kad-rado-aukso-bet-paaiskejo-kad-tai-yra-mokslui-daug-vertingesnis-dalykas-45166673).
 ```
 
 ```
