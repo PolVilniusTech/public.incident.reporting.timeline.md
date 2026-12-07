@@ -7692,7 +7692,7 @@ According these articles:
 * [-](https://www.tv3.lt/naujiena/lietuva/perspeja-nespausti-tokios-nuorodos-tauragiske-jau-prarado-pinigus-n1570345) scammers use telecommunication means, fake advertisement of contest, social media;
 * [-](https://www.delfi.lt/naujienos/kriminalai/jauna-vilnieti-apgavo-netikra-investiciju-specialiste-isviliojo-41-tukst-euru-120338225) scammers use telecommunication means, investment scam, social media;
 * [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3125233/klaipedos-panevezio-ir-siauliu-apskrityse-sukciai-isviliojo-apie-12-8-tukst-euru) scammers use telecommunication means, phishing, smishing, look-a-like site, pharming site, unauthorized access;
-* [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3126039/sukciai-is-astuoniu-gyventoju-isviliojo-daugiau-nei-46-tukstancius-euru) scammers use telecommunication means, impersonation and social engineering, plausible fake look-a-like site, pharming site, unauthorized access, advertisements;
+* [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3126039/sukciai-is-astuoniu-gyventoju-isviliojo-daugiau-nei-46-tukstancius-euru) scammers use telecommunication means, impersonation and social engineering, plausible fake look-a-like site, pharming site, unauthorized access, fake advertisements;
 * [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3127052/sukciai-is-triju-zmoniu-isviliojo-apie-55-8-tukst-euru) scammers use telecommunication means, fraud, investment scam, unauthorized access, vishing attack.
 ``` 
 
@@ -7709,6 +7709,39 @@ Plausible loss of Availability.
 ##### I ncident
 
 According the articles [-](https://www.delfi.lt/auto/autonaujienos/perkantiems-ar-parduodantiems-automobili-problemos-regitroje-120339062) some services of "Regitra" are unavailable.
+``` 
+
+```
+##### R esults
+Loss of Availability
+```
+
+```
+##### I ncident
+
+According these articles:
+* [-](https://jp.lt/is-dvieju-panevezieciu-saskaitu-nuskaiciuota-beveik-5-tukst-euru/) scammers use telecommunication means, smishing, pharming sites, unauthorized access;
+* [-](https://jp.lt/panevezio-rajone-is-vyro-saskaitos-nuskaiciuota-8-050-euru/) scammers use telecommunication means, fake financial Software Application, credential theft, unauthorized access;
+* [ELTA](https://www.respublika.lt/lt/naujienos/lietuva/nusikaltimai_ir_nelaimes/marijampoles-klaipedos-panevezio-ir-siauliu-apskrityse-sukciai-is-zmoniu-isviliojo-apie-233-tukst-euru/) scammers use telecommunication means, fake site of "Regitra", fake financial site, pharming sites, unauthorized access, investment scam;
+* [ELTA,BNS](https://www.lrt.lt/naujienos/lietuvoje/2/3133042/sukciai-ivairiais-budais-is-zmoniu-isviliojo-apie-44-3-tukst-euru) & [-](https://kaunas.kasvyksta.lt/112/kauno-policijai-pranesta-apie-sukcius-prisidengusius-ignitis-vardu) scammers use telecommunication means, vishing attack, fake site of "Regitra", fake site of "Ignitis", fake site, pharming sites, unauthorized access;
+* [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3134179/sukciai-is-penkiu-zmoniu-isviliojo-apie-17-9-tukst-euru) & [ELTA](https://www.tv3.lt/naujiena/lietuva/is-penkiu-gyventoju-sukciai-isviliojo-17-9-tukst-euru-n1574091) scammers use telecommunication means, social media scam, fake advertisement, fake site of "esveikata", malicious link on "esveikata", pharming sites, unauthorized access;
+* [-](https://rokiskiosirena.lt/naujiena/kriminalai/netikra-e-sveikata-nuoroda-paieskoje-rokiskio-gyventojui-tai-kainavo-5-000-euru) scammers use telecommunication means, SEO tools for better malicious advertisement, malicious link, cloning (creation) of Software account by impersonating victim, pharming site, unauthorized access;
+* [-](https://www.lrytas.lt/lietuvosdiena/kriminalai/2026/12/05/news/sukciu-sekme-du-vilniaus-gyventojai-prarado-gausybe-pinigu-45225445) & [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3135016/vilniuje-sukciai-is-vyro-banko-saskaitos-pasisavino-beveik-29-tukst-euru) scammers use telecommunication means, impersonation & social engineering, SEO tools for better malicious advertisement, malicious link, pharming site, unauthorized access. 
+``` 
+
+```
+##### R esults
+Plausible loss of Money.
+Plausible loss of Privacy.
+Plausible loss of Confidentiality.
+Plausible loss of Integrity.
+Plausible loss of Availability.
+```
+
+```
+##### I ncident
+
+According the article [-](https://www.delfi.lt/verslas/naujienos/seb-ispeja-laikinai-neveiks-dalis-paslaugu-120343525) for up to 5 hours gonna be unavailable information systems of the financial institution.
 ``` 
 
 ```
