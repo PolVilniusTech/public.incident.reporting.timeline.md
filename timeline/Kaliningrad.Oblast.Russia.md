@@ -475,3 +475,14 @@ Loss of Availability.
 ```
 
 ```
+##### I ncident
+
+According Article [-](https://www.delfi.lt/naujienos/uzsienyje/negaliu-to-suvokti-nutekinti-rusijos-rosstat-duomenys-120339903) there was the leak of data from the database(s) of "Росстат". 
+```
+
+```
+##### R esults
+Loss of Confidentiality.
+```
+
+```
