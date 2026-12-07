@@ -1028,3 +1028,27 @@ Loss of confidentiality.
 ```
 
 ```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/verslas/naujienos/nutekejo-deichmann-klientu-duomenys-120342209) there was unauthorized access to the system of the "Deichmann" company & the one entity from its sub-network. Between disclosed information of some users could be information as following: first name, last name, purchase agreement information & delivery addresses, e-mail addresses, phone numbers, payment types.
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.15min.lt/verslas/naujiena/bendroves/el-pinigu-istaiga-connectpay-pranesa-apie-incidenta-programisiai-pavoge-dalies-klientu-duomenis-663-2819322) data leak of "Connect Pay" company of some customers. Leaked information consist from: personal identification unique numbers, birthday dates & contact information. 
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
