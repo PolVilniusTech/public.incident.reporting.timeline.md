@@ -1052,3 +1052,121 @@ Loss of confidentiality.
 ```
 
 ```
+##### I ncident
+
+According following article [-](https://www.15min.lt/verslas/naujiena/transportas/ryanair-duomenu-nutekejimas-paveike-apie-500-tukst-keleiviu-667-2827216) there was incident in the payment platform "Apexx" to "Ryanair". Effected client information: first name, contact information, order no.
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/mokslas/mokslas/daliai-vartotoju-sutriko-facebook-ir-messenger-veikla-120347744) exists usage issues with following services: "Facebook" & "Messenger". 
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.15min.lt/verslas/naujiena/bendroves/nutekejo-wizz-air-klientu-duomenys-bendrove-siuncia-ispejimus-663-2827248) there was incident in the system, which is related to the "Wizz Air". Effected client information: email address, password codes.
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/verslas/transportas/nutekinti-lot-duomenys-120347860) there was incident in the Polish national air company LOT, which resulted with unauthorized access. Separate other incidents: "Ryanair", "Wizz Air", "Jet2". 
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://madeinvilnius.lt/verslas/vilniaus-rinka/vilniuje-veikiancio-piceriju-tinklo-klientu-duomenys-aptikti-rusijos-juodojoje-interneto-rinkoje/) there was incident in the unauthorized control of European data. Leaked information of "Dodo Pizza" clients: first name, email address, phone number are kept in Russian networks. 
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/mokslas/mokslas/itampa-zemes-orbitoje-rusija-pagrobe-36-britu-palydovus-120348935) "OneWeb" Low Orbit Satellites above European Union could be uncontrollable by their official owners. 
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.vz.lt/technologijos/2026/12/20/infolex-platformoje-uzfiksuotas-duomenu-saugos-incidentas-594453) was leaked information out of the service "Infolex" as following: first name, last name, email address, phone number, work address, username, password hash, IBAN numbers, search history, usage of AI assistant. 
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/verslas/naujienos/nutekejo-ikea-klientu-asmens-duomenys-120351416) was leaked information in systems of "IKEA" as following: first name, last name, email address, phone number, work address, username, password hash, IBAN numbers, search history, usage of AI assistant. 
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/verslas/naujienos/novature-duomenu-saugumo-incidentas-spraga-aptiko-patys-120350210) travel company "Novaturas" got security incident related to unauthorized access to their system. Limited amount of clients was effected.
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/verslas/energetika/po-kibernetines-atakos-sustabdyta-lenkijos-elektros-tinklo-operatores-interneto-svetaines-veikla-120351572) Polish company PSE shut down their website for undisclosed date & time.
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
