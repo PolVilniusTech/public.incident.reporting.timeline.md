@@ -7750,3 +7750,149 @@ Loss of Availability
 ```
 
 ```
+##### I ncident
+
+According following article [ELTA](https://www.respublika.lt/lt/naujienos/lietuva/kitos-lietuvos-zinios/dpd-lietuva-per-para-sulauke-per-300-pranesimu-del-sukciu-sms-zinuciu/) citizens gets smishing attacks, that impersonate service of "DPD Lietuva". 
+```
+
+```
+##### R esults
+Loss of integrity.
+```
+
+```
+##### I ncident
+
+According following articles [-](https://www.15min.lt/verslas/naujiena/bendroves/registru-centras-laikinai-stabdo-dalies-elektroniniu-paslaugu-teikima-tai-paveiks-ir-e-sveikata-663-2826224) & [-](https://www.15min.lt/verslas/naujiena/bendroves/registru-centras-laiku-sustabdzius-dali-paslaugu-pavyko-apsaugoti-duomenis-663-2832050) & [-](https://www.delfi.lt/verslas/naujienos/registru-centras-atkure-paslaugu-teikima-120347325) because of "Microsoft" communicated out security flaws "Registrų centras" shut downs couple of its services for pair days. 
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.15min.lt/verslas/naujiena/autorinka/regitra-paskelbe-apie-sutrikimus-1636-2826478) some services of "Regitra" are unavailable for undisclosed date & time.
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following article [BNS](https://www.15min.lt/verslas/naujiena/finansai/del-sistemu-atnaujinimo-laikinai-neveiks-dalis-vmi-e-paslaugu-662-2806576) some services of State Tax Inspectorate are unavailable for undisclosed date & time.
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.15min.lt/verslas/naujiena/energetika/eso-vadovas-elektros-tiekimo-sutrikimai-tiketina-bus-salinami-iki-pirmadienio-vakaro-664-2827730) increased amount of citizens with unavailable electricity because of plenty of snowfall.
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/naujienos/lietuvoje/vilniaus-rajono-savivaldybe-del-kibernetiniu-gresmiu-laikinai-atjunge-dvi-informacines-sistemas-120350404) Vilnius District Municipality shut downs pair of its services, which won't be accessible for undisclosed amount of date & time.
+
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.vz.lt/technologijos/2026/12/20/infolex-platformoje-uzfiksuotas-duomenu-saugos-incidentas-594453) was leaked information out of the service "Infolex" as following: first name, last name, email address, phone number, work address, username, password hash, IBAN numbers, search history, usage of AI assistant. 
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/verslas/naujienos/novature-duomenu-saugumo-incidentas-spraga-aptiko-patys-120350210) travel company "Novaturas" got security incident related to unauthorized access to their system. Limited amount of clients was effected.
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.15min.lt/verslas/naujiena/bendroves/dalis-seb-banko-klientu-susidure-su-trikdziais-663-2831266) clients can't access some services of the financial company SEB.
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following article [-](https://kaunas.kasvyksta.lt/verslas/po-priverstines-pauzes-zinios-is-orlen-degaliniu-tinklo) Polish company "Orlen" has partially closed their service(s) terminals because of cybersecurity attack. 
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following articles [-](https://www.delfi.lt/sveikata/sveikatos-naujienos/buvo-apribotas-prisijungimas-prie-dalies-gydymo-istaigu-sistemu-gyventojai-jau-pajuto-nepatogumus-120351460), [ELTA](https://www.delfi.lt/sveikata/sveikatos-naujienos/centro-poliklinikoje-kibernetine-ataka-aiskinasi-kokie-duomenys-galejo-buti-paveikti-120350258), [ELTA](https://www.delfi.lt/sveikata/sveikatos-naujienos/kibernetine-ataka-patyre-ir-karoliniskiu-poliklinika-pranese-ar-saugus-pacientu-duomenys-120350447) & [ELTA](https://www.delfi.lt/verslas/naujienos/registru-centras-apribojo-sesiu-savivaldybiu-ir-dvieju-polikliniku-prieiga-prie-duomenu-120350391) "e.sveikata" was temporary unavailable, some servers was breached, access between "Registrų centras" and health services got limitations & temporary restrictions.
+```
+
+```
+##### R esults
+Loss of availability.
+Loss of integrity.
+```
+
+```
+##### I ncident
+
+According these articles:
+* [BNS](https://www.tv3.lt/naujiena/lietuva/zarasuose-ir-vilniuje-sukciai-isviliojo-26-tukst-euru-n1575644) scammers use telecommunication means, vishing, social engineering & impersonation;
+* [-](https://www.lrytas.lt/lietuvosdiena/kriminalai/2026/12/14/news/mazeikiskis-jungesi-prie-sodros-svetaines-bet-pataike-pas-sukcius-is-saskaitos-iskeliavo-53-tukst-euru-45342102) & [-](https://www.15min.lt/naujiena/aktualu/lietuva/sukciai-isviliojo-beveik-200-tukst-euru-gyventojus-apgavo-netikros-sodros-ignicio-ir-regitros-svetaines-56-2832468) & [BNS](https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/prisijunge-prie-netikru-svetainiu-keli-gyventojai-neteko-91-tukst-euru-59-2832470) & [-](https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/is-pakruojo-rajonogyventojo-sukciai-pasisavino-3-tukst-euru-59-2832832) scammers use telecommunication means, man-int-the-middle "Smart-ID" service attack, fake "Sodra" website, fake "Regitra" website(s), pharming site, unauthorized access;
+* [ELTA](https://m.kauno.diena.lt/naujienos/kriminalai/po-keliu-spustelejimu-banko-saskaitos-dingo-beveik-20-tukst-euru-1787695) & [-](https://www.15min.lt/naujiena/aktualu/lietuva/sukciai-isviliojo-beveik-200-tukst-euru-gyventojus-apgavo-netikros-sodros-ignicio-ir-regitros-svetaines-56-2832468) & [BNS](https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/prisijunge-prie-netikru-svetainiu-keli-gyventojai-neteko-91-tukst-euru-59-2832470) scammers use telecommunication means, fake "Ignitis" website, pharming site, man-in-the-middle financial institution service attack, unauthorized access;
+* [-](https://www.delfi.lt/verslas/mano-eurai/nesugebejau-atskirti-e-sveikata-prisidenge-sukciai-isviliojo-tukstancius-euru-120350129) scammers use telecommunication means, fake "e.sveikata" website, man-int-the-middle "Smart-ID" service attack, pharming site, unauthorized access;
+* [-](https://www.15min.lt/verslas/naujiena/finansai/swedbank-ispeja-apie-sukciu-platinama-netikra-banko-programele-662-2832298) scammers use telecommunication means, fake financial software application, impersonation of "Swedbank" Software Application;
+* [ELTA](https://www.lrt.lt/naujienos/lietuvoje/2/3152038/sukciai-apgaule-is-gyventoju-ivairiose-salies-vietose-isviliojo-apie-80-4-tukst-euru) scammers use telecommunication means, fake advertisements, fake websites, fake "Enefit" website, fake "Sodra" website, fake "Luminor" Software App (or Website), pharming site, unauthorized access;
+``` 
+
+```
+##### R esults
+Plausible loss of Money.
+Plausible loss of Privacy.
+Plausible loss of Confidentiality.
+Plausible loss of Integrity.
+Plausible loss of Availability.
+```
+
+```
