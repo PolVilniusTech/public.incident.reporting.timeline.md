@@ -372,3 +372,37 @@ Loss of Privacy.
 ```
 
 ```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/verslas/transportas/nutekinti-lot-duomenys-120347860) there was incident in the Polish national air company LOT, which resulted with unauthorized access. Separate other incidents: "Ryanair", "Wizz Air", "Jet2". 
+```
+
+```
+##### R esults
+Loss of privacy.
+Loss of confidentiality.
+```
+
+```
+##### I ncident
+
+According following article [-](https://kaunas.kasvyksta.lt/verslas/po-priverstines-pauzes-zinios-is-orlen-degaliniu-tinklo) Polish company "Orlen" has partially closed their service(s) terminals because of cybersecurity attack. 
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
+##### I ncident
+
+According following article [-](https://www.delfi.lt/verslas/energetika/po-kibernetines-atakos-sustabdyta-lenkijos-elektros-tinklo-operatores-interneto-svetaines-veikla-120351572) Polish company PSE shut down their website for undisclosed date & time.
+```
+
+```
+##### R esults
+Loss of availability.
+```
+
+```
